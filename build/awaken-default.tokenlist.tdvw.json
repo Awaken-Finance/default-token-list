@@ -1,0 +1,70 @@
+{
+  "name": "Awaken Default List",
+  "timestamp": "2024-5-16T07:49:24.259Z",
+  "version": {
+    "major": 2,
+    "minor": 0,
+    "patch": 1
+  },
+  "tags": {},
+  "logoURI": "ipfs://QmNa8mQkrNKp1WEEeGjFezDmDeodkWRevGFN8JCV7b4Xir",
+  "keywords": ["default", "awaken"],
+  "tokens": [
+    {
+      "name": "ELF token",
+      "symbol": "ELF",
+      "address": "ELF",
+      "chainId": "tDVW",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "name": "USDT token",
+      "symbol": "USDT",
+      "address": "USDT",
+      "chainId": "tDVW",
+      "decimals": 6,
+      "logoURI": ""
+    },
+    {
+      "name": "ETH",
+      "symbol": "ETH",
+      "address": "",
+      "chainId": "tDVW",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "name": "BNB Token",
+      "symbol": "BNB",
+      "address": "",
+      "chainId": "tDVW",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "name": "USDC",
+      "symbol": "USDC",
+      "address": "",
+      "chainId": "tDVW",
+      "decimals": 6,
+      "logoURI": ""
+    },
+    {
+      "name": "DAI",
+      "symbol": "DAI",
+      "address": "",
+      "chainId": "tDVW",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "name": "Schrodinger",
+      "symbol": "SGR-1",
+      "decimals": 8,
+      "chainId": "tDVW",
+      "address": "",
+      "logoURI": ""
+    }
+  ]
+}

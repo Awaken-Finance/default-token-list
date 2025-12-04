@@ -1,0 +1,70 @@
+{
+  "name": "Awaken Default List",
+  "timestamp": "2024-5-16T07:49:24.259Z",
+  "version": {
+    "major": 2,
+    "minor": 0,
+    "patch": 1
+  },
+  "tags": {},
+  "logoURI": "ipfs://QmNa8mQkrNKp1WEEeGjFezDmDeodkWRevGFN8JCV7b4Xir",
+  "keywords": ["awaken", "default"],
+  "tokens": [
+    {
+      "name": "ELF token",
+      "symbol": "ELF",
+      "address": "ELF",
+      "chainId": "AELF",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "name": "USDT token",
+      "symbol": "USDT",
+      "address": "USDT",
+      "chainId": "AELF",
+      "decimals": 6,
+      "logoURI": ""
+    },
+    {
+      "name": "ETH",
+      "symbol": "ETH",
+      "address": "",
+      "chainId": "AELF",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "name": "BNB Token",
+      "symbol": "BNB",
+      "address": "",
+      "chainId": "AELF",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "name": "USDC",
+      "symbol": "USDC",
+      "address": "",
+      "chainId": "AELF",
+      "decimals": 6,
+      "logoURI": ""
+    },
+    {
+      "name": "DAI",
+      "symbol": "DAI",
+      "address": "",
+      "chainId": "AELF",
+      "decimals": 8,
+      "logoURI": ""
+    },
+    {
+      "name": "Schrodinger",
+      "symbol": "SGR-1",
+      "decimals": 8,
+      "chainId": "AELF",
+      "address": "",
+      "logoURI": ""
+    }
+  ]
+}
